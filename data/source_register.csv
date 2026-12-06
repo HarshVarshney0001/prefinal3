@@ -1,0 +1,6 @@
+company,nse_symbol,title,fiscal_year,file,url,source_type,download_method,download_date,status
+Wipro,WIPRO,Wipro Integrated Annual Report 2025-26,FY2025-26 (Apr-2025 to Mar-2026),wipro_fy26.pdf,https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/Integrated-annual-report-2025-26.pdf,company IR page,script (curl),2026-12-06,downloaded
+TCS,TCS,TCS Integrated Annual Report 2025-26,FY2025-26 (Apr-2025 to Mar-2026),tcs_fy26.pdf,https://www.tcs.com/investors,company IR page,browser (site blocks scripts),2026-12-06,downloaded
+Infosys,INFY,Infosys Integrated Annual Report 2025-26,FY2025-26 (Apr-2025 to Mar-2026),infosys_fy26.pdf,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf,company IR page,browser (site blocks scripts),2026-12-06,downloaded
+HCLTech,HCLTECH,HCLTech Integrated Annual Report 2025-26,FY2025-26 (Apr-2025 to Mar-2026),hcltech_fy26.pdf,https://www.hcltech.com/en-us/hcl-annual-report-2026/pdfs/Annual-Report-2025-26,company IR page,browser (site blocks scripts),2026-12-06,downloaded
+Tech Mahindra,TECHM,Tech Mahindra Integrated Annual Report 2025-26,FY2025-26 (Apr-2025 to Mar-2026),techm_fy26.pdf,https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2025-2026.pdf,company IR page,script (curl),2026-12-06,downloaded

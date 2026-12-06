@@ -1,0 +1,9 @@
+# annual-report PDFs: large, third-party — download from data/source_register.csv
+data/raw/*
+!data/raw/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+venv/
+.env
